@@ -1,0 +1,11 @@
+import Login from '@/components/Auth/Login';
+
+const Page = () => {
+    return (
+        <div>
+            <Login />
+        </div>
+    );
+};
+
+export default Page;
